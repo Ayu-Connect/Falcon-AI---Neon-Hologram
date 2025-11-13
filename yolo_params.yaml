@@ -1,0 +1,5 @@
+train: C:\Users\ayusr\Downloads\Hackathon_Dataset\train\images
+val: C:\Users\ayusr\Downloads\Hackathon_Dataset\val\images
+test: C:\Users\ayusr\Downloads\Hackathon_Dataset\test\images
+nc: 7
+names: ['OxygenTank', 'NitrogenTank', 'FirstAidBox', 'FireAlarm', 'SafetySwitchPanel', 'EmergencyPhone', 'FireExtinguisher']                                         

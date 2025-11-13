@@ -1,0 +1,12 @@
+streamlit
+ultralytics
+opencv-python
+numpy
+pillow
+pyyaml
+requests
+matplotlib
+psutil
+tqdm
+sounddevice
+playsound
