@@ -1,0 +1,85 @@
+########################################
+# 1. Python Cache & Bytecode
+########################################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+########################################
+# 2. Virtual Environment (Conda/venv)
+########################################
+env/
+venv/
+.venv/
+ENV/
+ENV_SETUP/
+
+########################################
+# 3. OS & Editor Files
+########################################
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+########################################
+# 4. YOLO & Training Output
+########################################
+runs/
+**/runs/
+**/train*/
+**/train2/
+**/detect/
+**/weights/
+
+########################################
+# 5. Model Weights (DO NOT upload to GitHub)
+########################################
+*.pt
+*.onnx
+*.engine
+*.pb
+
+########################################
+# 6. Dataset Folders (Your Hackathon Dataset)
+########################################
+train/
+val/
+test/
+
+# Allow classes & yaml files inside dataset (important)
+!*.txt
+!*.yaml
+
+########################################
+# 7. Images/Videos (optional)
+########################################
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+########################################
+# 8. Temporary / Cache Files
+########################################
+*.cache
+*.tmp
+*.log
+
+########################################
+# 9. Batch Scripts (your ENV_SETUP)
+########################################
+*.bat
+
+########################################
+# 10. Streamlit Cache
+########################################
+.streamlit/
+.streamlit/cache/

@@ -62,3 +62,7 @@ The app performs real-time detection for the following **7 industrial safety cla
 
 # 🏗️ **Project Structure**
 
+## 📥 Download Trained YOLOv8 Model (best.pt)
+
+🔗 **Model Link**: https://drive.google.com/file/d/1S2JOqcz4ZL-aJBI7e98gpM0LRePtug8p/view?usp=sharing 
+*(Click to download — used in Streamlit app for inference)*
