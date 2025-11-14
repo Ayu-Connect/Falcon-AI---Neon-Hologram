@@ -1,26 +1,34 @@
-# Ignore training output and heavy folders
-runs/
+# Ignore dataset folders
 train/
 val/
 test/
-
-# Ignore large model weights
-*.pt
-
-# Ignore environment setup folders
+runs/
 Hackathon2_scripts/
-ENV_SETUP/
-venv/
-.env/
-__pycache__/
 
-# Ignore cache + temp files
-*.jpg
-*.png
-*.jpeg
+# Ignore YOLO outputs & cache
 *.cache
-*.zip
-*.mp4
+*.tmp
+*.log
 
-# Allow UI assets folder if needed
-!assets/
+# Model weight files (best.pt, last.pt)
+*.pt
+*.weights
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode settings
+.vscode/
+
+# Streamlit cache
+.streamlit/
+.streamlit/cache/
+
+# Ignore folders inside train/val/test if any got recreated
+*/images/
+*/labels/
+
+# Ignore environment files
+ENV_SETUP/
+*.bat
