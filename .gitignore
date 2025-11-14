@@ -1,34 +1,78 @@
-# Ignore dataset folders
-train/
-val/
-test/
-runs/
-Hackathon2_scripts/
-
-# Ignore YOLO outputs & cache
-*.cache
-*.tmp
-*.log
-
-# Model weight files (best.pt, last.pt)
-*.pt
-*.weights
-
-# Python cache
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# VSCode settings
-.vscode/
-
-# Streamlit cache
-.streamlit/
-.streamlit/cache/
-
-# Ignore folders inside train/val/test if any got recreated
-*/images/
-*/labels/
-
-# Ignore environment files
+# Virtual Environment
 ENV_SETUP/
-*.bat
+.venv/
+venv/
+
+# YOLO Model Files (large)
+*.pt
+*.pth
+*.weights
+*.onnx
+*.engine
+*.tflite
+*.mlmodel
+
+# Training outputs and runs
+runs/
+train/train1/
+weights/
+results/
+wandb/
+
+# Dataset cache files
+*.cache
+*.cache.npy
+
+# Large image datasets
+train/images/
+val/images/
+test/images/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment variables
+.env
+.env.local
